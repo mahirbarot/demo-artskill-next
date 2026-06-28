@@ -1,0 +1,270 @@
+[
+  {
+    "id": "HAS-8108",
+    "clientName": "Playwright Test",
+    "companyName": "",
+    "email": "playwright@test.com",
+    "phone": "",
+    "serviceRequired": "Vector Conversion",
+    "projectDescription": "End-to-end test submission from Playwright",
+    "deadline": "2026-07-01",
+    "budget": "",
+    "uploadedFile": "direct_submission.zip",
+    "googleDriveLink": "",
+    "additionalNotes": "",
+    "status": "Todo",
+    "priority": "Medium",
+    "submissionDate": "2026-06-28T13:29:46.776Z",
+    "notes": "",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-28T13:29:46.776Z",
+        "updatedBy": "System",
+        "comment": "Project files and details successfully submitted via intake form."
+      }
+    ]
+  },
+  {
+    "id": "HAS-8107",
+    "clientName": "Test User",
+    "companyName": "",
+    "email": "test@example.com",
+    "phone": "",
+    "serviceRequired": "Vector Conversion",
+    "projectDescription": "Test submission",
+    "deadline": "2026-07-01",
+    "budget": "",
+    "uploadedFile": "",
+    "googleDriveLink": "",
+    "additionalNotes": "",
+    "status": "In Progress",
+    "priority": "High",
+    "submissionDate": "2026-06-28T13:27:20.238Z",
+    "notes": "Test note",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-28T13:27:20.238Z",
+        "updatedBy": "System",
+        "comment": "Project files and details successfully submitted via Tally Form."
+      },
+      {
+        "status": "In Progress",
+        "updatedAt": "2026-06-28T13:27:20.294Z",
+        "updatedBy": "admin",
+        "comment": "Started work"
+      }
+    ]
+  },
+  {
+    "id": "HAS-8104",
+    "clientName": "Sarah Jenkins",
+    "companyName": "Scribe Apparel Co.",
+    "email": "sarah@scribeapparel.com",
+    "phone": "+1 (555) 392-1049",
+    "serviceRequired": "Ghost Mannequin",
+    "projectDescription": "Merge neck joins and sleeves for 18 items of our Summer linen shirt lineup. Clean wrinkles.",
+    "deadline": "2026-06-30",
+    "budget": "$360",
+    "uploadedFile": "summer_linen_package.zip",
+    "googleDriveLink": "https://drive.google.com/drive/folders/1aBcD_ScribeApparelSummer",
+    "additionalNotes": "Please maintain standard shadows below the collar. Uniform sizing.",
+    "status": "In Progress",
+    "priority": "High",
+    "submissionDate": "2026-06-27T10:14:00Z",
+    "notes": "Assigning to lead clothing retoucher. Files downloaded and verified.",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-27T10:14:00Z",
+        "updatedBy": "System",
+        "comment": "Client submitted form via Tally"
+      },
+      {
+        "status": "Review",
+        "updatedAt": "2026-06-27T11:30:00Z",
+        "updatedBy": "Admin",
+        "comment": "Details verified, files checked"
+      },
+      {
+        "status": "In Progress",
+        "updatedAt": "2026-06-27T12:00:00Z",
+        "updatedBy": "Admin",
+        "comment": "Production started"
+      }
+    ]
+  },
+  {
+    "id": "HAS-8105",
+    "clientName": "Marcus Thorne",
+    "companyName": "PrimeMerch Global",
+    "email": "marcus@primemerch.com",
+    "phone": "+1 (555) 482-1920",
+    "serviceRequired": "Digitizing Services",
+    "projectDescription": "Logo vector-to-stitch digitization for left chest caps and heavy hoodies. Needs DST and PES formats.",
+    "deadline": "2026-07-02",
+    "budget": "$120",
+    "uploadedFile": "primemerch_logo_vector.eps",
+    "googleDriveLink": "",
+    "additionalNotes": "Need a test sew report if possible. Stitch count should be around 8k.",
+    "status": "Review",
+    "priority": "Medium",
+    "submissionDate": "2026-06-28T04:20:00Z",
+    "notes": "Checked SVG. Needs tight underlays for polyester caps. Will begin soon.",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-28T04:20:00Z",
+        "updatedBy": "System",
+        "comment": "Client submitted form via Tally"
+      },
+      {
+        "status": "Review",
+        "updatedAt": "2026-06-28T05:00:00Z",
+        "updatedBy": "Admin",
+        "comment": "Awaiting stitch artist queue allocation"
+      }
+    ]
+  },
+  {
+    "id": "HAS-8106",
+    "clientName": "Elena Rostova",
+    "companyName": "Aura Cosmetics",
+    "email": "elena@auracosmetics.co",
+    "phone": "+33 6 1234 5678",
+    "serviceRequired": "Photo Retouching",
+    "projectDescription": "Surgical makeup blending and high-end skin retouching on 5 promotional headshots.",
+    "deadline": "2026-07-05",
+    "budget": "$500",
+    "uploadedFile": "skin_headshots_raw.zip",
+    "googleDriveLink": "https://drive.google.com/drive/folders/1xYz_AuraBeautyRaw",
+    "additionalNotes": "Keep the original skin pore texture. Frequency separation technique required.",
+    "status": "Todo",
+    "priority": "Urgent",
+    "submissionDate": "2026-06-28T05:30:00Z",
+    "notes": "",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-28T05:30:00Z",
+        "updatedBy": "System",
+        "comment": "Client submitted form via Tally"
+      }
+    ]
+  },
+  {
+    "id": "HAS-8101",
+    "clientName": "David Kim",
+    "companyName": "Velo Sports Gear",
+    "email": "david@velosports.com",
+    "phone": "+1 (555) 902-3940",
+    "serviceRequired": "Background Removal",
+    "projectDescription": "Batch removal of background for 120 sports helmet catalog pictures. Render onto transparent PNG.",
+    "deadline": "2026-06-26",
+    "budget": "$150",
+    "uploadedFile": "velo_helmets_raw.zip",
+    "googleDriveLink": "",
+    "additionalNotes": "Deliver 1500x1500px square format. Web-optimized.",
+    "status": "Delivered",
+    "priority": "Low",
+    "submissionDate": "2026-06-24T08:15:00Z",
+    "notes": "Completed beautifully. Deliverable downloaded by client.",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-24T08:15:00Z",
+        "updatedBy": "System",
+        "comment": "Form submission"
+      },
+      {
+        "status": "Review",
+        "updatedAt": "2026-06-24T09:00:00Z",
+        "updatedBy": "Admin"
+      },
+      {
+        "status": "In Progress",
+        "updatedAt": "2026-06-24T09:30:00Z",
+        "updatedBy": "Admin"
+      },
+      {
+        "status": "Completed",
+        "updatedAt": "2026-06-25T15:00:00Z",
+        "updatedBy": "Admin",
+        "comment": "File package assembled"
+      },
+      {
+        "status": "Delivered",
+        "updatedAt": "2026-06-25T16:20:00Z",
+        "updatedBy": "Admin",
+        "comment": "Download links dispatched"
+      }
+    ]
+  },
+  {
+    "id": "HAS-8102",
+    "clientName": "Thomas Vance",
+    "companyName": "Vance Signs",
+    "email": "tommy@vancesigns.biz",
+    "phone": "+1 (555) 782-9904",
+    "serviceRequired": "Vector Conversion",
+    "projectDescription": "Reconstruct a heavily pixelated vintage logo from a 200px scan into infinite vector AI format.",
+    "deadline": "2026-06-27",
+    "budget": "$75",
+    "uploadedFile": "pixelated_vintage_logo.jpg",
+    "googleDriveLink": "",
+    "additionalNotes": "Need exact match for the historical typography if possible, or trace letters.",
+    "status": "Completed",
+    "priority": "Medium",
+    "submissionDate": "2026-06-25T14:40:00Z",
+    "notes": "Hand-traced matching letters perfectly using Bezier curves.",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-25T14:40:00Z",
+        "updatedBy": "System"
+      },
+      {
+        "status": "Review",
+        "updatedAt": "2026-06-25T15:30:00Z",
+        "updatedBy": "Admin"
+      },
+      {
+        "status": "In Progress",
+        "updatedAt": "2026-06-25T16:00:00Z",
+        "updatedBy": "Admin"
+      },
+      {
+        "status": "Completed",
+        "updatedAt": "2026-06-26T18:00:00Z",
+        "updatedBy": "Admin",
+        "comment": "Completed tracing. Exported AI and SVG."
+      }
+    ]
+  },
+  {
+    "id": "HAS-8103",
+    "clientName": "Clara Oswald",
+    "companyName": "Tardis Collectibles",
+    "email": "clara@tardiscollectibles.org",
+    "phone": "+44 7700 900077",
+    "serviceRequired": "Clipping Path",
+    "projectDescription": "Create clipping paths for 45 porcelain antique figures. Backgrounds should be pure white.",
+    "deadline": "2026-06-29",
+    "budget": "$225",
+    "uploadedFile": "tardis_porcelain_pack.rar",
+    "googleDriveLink": "https://drive.google.com/drive/folders/1_TardisPorcelain45",
+    "additionalNotes": "Slight feather on reflections is required to look natural.",
+    "status": "Todo",
+    "priority": "Medium",
+    "submissionDate": "2026-06-26T22:12:00Z",
+    "notes": "Will download folders and start production queue tomorrow morning.",
+    "timeline": [
+      {
+        "status": "Todo",
+        "updatedAt": "2026-06-26T22:12:00Z",
+        "updatedBy": "System"
+      }
+    ]
+  }
+]
